@@ -1,3 +1,3 @@
 Custom Items
 
-[Soldier](Soldier)
+### [Soldier](Soldier)
