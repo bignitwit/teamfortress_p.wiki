@@ -16,3 +16,8 @@
 * Jumper variant of the detonator
 
 # Melees
+
+### The Stunstick
+
+* On Hit: Slow target's movement for 40% for 3 seconds
+* -33% damage penalty
