@@ -3,6 +3,7 @@
 # Secondaries
 
 ### The Spas-12 ([Model](https://steamcommunity.com/sharedfiles/filedetails/?id=3168872482))
+### ### Type: Shotgun
 [Shared with Soldier]
 
 * +25% damage bonus
