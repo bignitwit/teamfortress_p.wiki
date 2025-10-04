@@ -1,7 +1,7 @@
 All pre-existing item changes, both major reworks and minor stat tweaks
 
-
 # Tweaks
+Small changes to items, usually additional features or stat additions
 
 ## The Short Circuit (Secondary - Engineer)
 * Short circuit jumps are now easier to pull off 
@@ -10,6 +10,7 @@ All pre-existing item changes, both major reworks and minor stat tweaks
 * User can coat themselves if standing too close to the explosion
 
 # Reworks
+More involved changes to items, reworking how the item functions
 
 ## The Hot Hand (Melee - Pyro)
 * Grants a mutual speed boost to both the user and a hit teammate
