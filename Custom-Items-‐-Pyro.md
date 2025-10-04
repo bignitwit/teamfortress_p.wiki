@@ -2,4 +2,17 @@
 
 # Secondaries
 
+### The Spas-12 ([Model](https://steamcommunity.com/sharedfiles/filedetails/?id=3168872482))
+[Shared with Soldier]
+
+* +25% damage bonus
+* 15% more accurate
+* Alt-Fire: Fire a double shot
+* 33% slower firing speed
+* This weapon deploys 10% slower
+
+### The Detonator Jumper
+
+* Jumper variant of the detonator
+
 # Melees
