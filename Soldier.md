@@ -1,7 +1,7 @@
 # Primaries
 
-### The Rebel's Wrath
-[Model](https://steamcommunity.com/sharedfiles/filedetails/?id=3518734707)
+### The Rebel's Wrath ([Model](https://steamcommunity.com/sharedfiles/filedetails/?id=3518734707) by Griefyn)
+
 * +50% clip size
 * Rockets follow where the user is aiming for a short time after firing
 * -15% damage penalty
