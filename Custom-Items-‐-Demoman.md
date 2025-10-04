@@ -3,6 +3,8 @@
 # Secondaries
 
 ### The Carpet Bomber
+Type: Stickybomb Launcher
+
 A stickylauncher variant of the [Beggar's Bazooka](https://wiki.teamfortress.com/wiki/Beggar%27s_Bazooka)
 
 * Hold Fire to load up to six Stickies; Release Fire to unleash the barrage
@@ -12,6 +14,8 @@ A stickylauncher variant of the [Beggar's Bazooka](https://wiki.teamfortress.com
 * No ammo from dispensers while active
 
 ### The Trojan Horse
+Type: Stickybomb Launcher
+
 * Stickybombs shot by this weapon can attach to teammates and enemy players (Also MVM Tanks)
 * +100% damage force
 * -20% damage penalty
