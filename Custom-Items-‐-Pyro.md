@@ -3,7 +3,7 @@
 # Secondaries
 
 ### The Spas-12 ([Model](https://steamcommunity.com/sharedfiles/filedetails/?id=3168872482))
-### ### Type: Shotgun
+Type: Shotgun
 [Shared with Soldier]
 
 * +25% damage bonus
@@ -13,6 +13,7 @@
 * This weapon deploys 10% slower
 
 ### The Detonator Jumper
+Type: Flare Gun
 
 * Jumper variant of the detonator
 
